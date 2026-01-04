@@ -38,3 +38,4 @@ input::placeholder{color:#444}
 .radio-option label{display:block;padding:16px;background:#000;border:1px solid #1a1a1a;border-radius:4px;cursor:pointer;text-align:center;transition:border-color 0.2s;margin-bottom:0;font-weight:500;text-transform:none;letter-spacing:0}
 .radio-option input[type="radio"]:checked + label{border-color:#fff;background:#1a1a1a}
 
+
